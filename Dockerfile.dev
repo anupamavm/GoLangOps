@@ -1,0 +1,20 @@
+FROM golang:1.24-alpine
+
+# Set working directory
+WORKDIR /app
+
+# Install Air (hot reload) - use v1.43.0 for Go 1.24 compatibility
+RUN go install github.com/cosmtrek/air@v1.43.0
+
+# Copy go.mod and go.sum first (for caching)
+COPY go.mod go.sum ./
+RUN go mod download
+
+# Copy the entire project
+COPY . .
+
+# Expose app port
+EXPOSE 8080
+
+# Default command uses Air
+CMD ["air"]
