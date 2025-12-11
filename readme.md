@@ -77,7 +77,7 @@ GoLangOps/
 ### 1. Clone the repository
 
 ```sh
-git clone https://github.com/yourusername/GoLangOps.git
+git clone https://github.com/anupamavm/GoLangOps.git
 cd GoLangOps
 ```
 
@@ -174,49 +174,6 @@ go run ./cmd/api
 
 ---
 
-## API Endpoints
-
-### Postman Collection
-
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/43935529-2da86d90-937a-412e-85f9-c7447a9598c7?action=share&creator=43935529)
-
-Or [view the collection](https://anupamamorapitiya.postman.co/workspace/Anupama-Morapitiya's-Workspace~15e8882f-df0e-498f-8ca2-26e6c9da1525/collection/43935529-2da86d90-937a-412e-85f9-c7447a9598c7?action=share&creator=43935529) directly.
-
-### Available Endpoints
-
-| ------ | -------- | ------------------------ | :-----------: |
-| GET | /health | Health check | ❌ No |
-| POST | /signup | Create a new user | ❌ No |
-| POST | /login | Authenticate and get JWT | ❌ No |
-| GET | /profile | Protected route example | ✅ Yes |
-
-### Signup Request Example
-
-```json
-{
-	"name": "John Doe",
-	"email": "john@example.com",
-	"password": "password123"
-}
-```
-
-### Login Request Example
-
-```json
-{
-	"email": "john@example.com",
-	"password": "password123"
-}
-```
-
-### Authorization Header for protected routes
-
-```
-Authorization: Bearer <JWT_TOKEN>
-```
-
----
-
 ## Future Enhancements
 
 - Add refresh tokens
@@ -226,7 +183,3 @@ Authorization: Bearer <JWT_TOKEN>
 - Logging & structured error responses
 
 ---
-
-## License
-
-MIT License – see LICENSE file.
