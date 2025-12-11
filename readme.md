@@ -176,12 +176,19 @@ go run ./cmd/api
 
 ## API Endpoints
 
-| Method | Endpoint | Description              | Auth Required |
+### Postman Collection
+
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/43935529-2da86d90-937a-412e-85f9-c7447a9598c7?action=share&creator=43935529)
+
+Or [view the collection](https://anupamamorapitiya.postman.co/workspace/Anupama-Morapitiya's-Workspace~15e8882f-df0e-498f-8ca2-26e6c9da1525/collection/43935529-2da86d90-937a-412e-85f9-c7447a9598c7?action=share&creator=43935529) directly.
+
+### Available Endpoints
+
 | ------ | -------- | ------------------------ | :-----------: |
-| GET    | /health  | Health check             |     ❌ No     |
-| POST   | /signup  | Create a new user        |     ❌ No     |
-| POST   | /login   | Authenticate and get JWT |     ❌ No     |
-| GET    | /profile | Protected route example  |    ✅ Yes     |
+| GET | /health | Health check | ❌ No |
+| POST | /signup | Create a new user | ❌ No |
+| POST | /login | Authenticate and get JWT | ❌ No |
+| GET | /profile | Protected route example | ✅ Yes |
 
 ### Signup Request Example
 
